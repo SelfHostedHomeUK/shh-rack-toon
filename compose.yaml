@@ -1,0 +1,12 @@
+services:
+  rack-toon:
+    build: ./app
+    container_name: shh-rack-toon
+    restart: unless-stopped
+    network_mode: host   # so it can see your LAN
+    cap_add:
+      - NET_RAW          # for ping
+    environment:
+      PORT: 8099
+    volumes:
+      - ./data:/data
