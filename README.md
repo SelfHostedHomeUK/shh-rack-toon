@@ -2,9 +2,9 @@
 
 # SHH Rack Toon
 
-Finds the kit on your home network and draws it as a neon cartoon rack, with lights that change when something stops answering.
+Finds kit on your home network and draws it as a neon cartoon rack, with lights that change when something stops answering.
 
-Nobody needs this. It's a bit of fun, and it comes with a houseplant.
+Nobody needs this. It's just a bit of fun, that comes with a houseplant.
 
 <p align="center"><img src="docs/rack.png" width="480" alt="A cartoon rack holding a router, two Raspberry Pis, a server with a VM in it, four USB drives, a WiFi extender and a Bitaxe"></p>
 
