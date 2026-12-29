@@ -11,7 +11,7 @@ Nobody needs this. It's just a bit of fun, that comes with a houseplant.
 ## What it does
 
 - **Finds your kit.** Press one button, and a radar shows each device as it answers.
-- **Draws your rack.** There are drawings for routers, switches, servers, Pis, NAS boxes, USB drives, VMs, Bitaxes, phones and more. Anything it can't work out becomes a mystery box.
+- **Draws your rack.** There are drawings for routers, switches, servers, Pis, NAS boxes, USB drives, VMs, Bitaxe miners, phones and more. Anything it can't work out becomes a mystery box.
 - **Keeps the lights live.** Every device has a light that shows if it's still there.
 - **Fills a screen.** Wall view is made for an old tablet or a spare monitor.
 - **Saves the picture**, as a PNG or an SVG. IP addresses are left off unless you ask for them.
