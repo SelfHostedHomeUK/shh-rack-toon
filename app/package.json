@@ -1,0 +1,9 @@
+{
+  "name": "shh-rack-toon",
+  "version": "0.2.0",
+  "description": "Finds the kit on your LAN and draws it as a neon cartoon rack, with live lights",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "license": "MIT",
+  "dependencies": { "express": "^4.18.0", "xml2js": "^0.6.2" }
+}
