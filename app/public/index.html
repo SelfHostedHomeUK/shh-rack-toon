@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a0820">
+<title>SHH Rack Toon</title>
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <img src="/penguin.png" alt="" width="44" height="44">
+  <h1>SHH <span>Rack Toon</span></h1>
+</header>
+<main>
+  <section id="stage" aria-label="Your rack"></section>
+  <div id="side">
+    <section id="finder">
+      <form id="find">
+        <label for="target">Your network</label>
+        <div class="line"><input id="target" autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="decimal" placeholder="192.168.1.0/24"><button class="go" id="go">Find my kit</button></div>
+      </form>
+      <p id="say" role="status"></p>
+    </section>
+    <section id="share" hidden>
+      <div class="line wrap">
+        <button id="png">Save picture</button><button id="svg">Save as SVG</button><button id="prompt">Copy polish prompt</button><a class="btn" href="/wall">Wall view</a>
+      </div>
+      <label class="tick"><input type="checkbox" id="ips"> Show IP addresses</label>
+      <label class="tick"><input type="checkbox" id="credit"> Show “made with SHH Rack Toon”</label>
+    </section>
+    <section id="kit" hidden>
+      <h2>Your kit</h2>
+      <p class="dim" id="summary"></p>
+      <ul id="list"></ul>
+      <button id="add">Add something by hand</button>
+    </section>
+  </div>
+</main>
+<script src="/draw.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
